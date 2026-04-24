@@ -1,0 +1,1 @@
+All simulation data generation and methods applied for imputation are based on this paper: Schafer, J. L., & Graham, J. W. (2002). Missing data: our view of the state of the art. Psychological methods, 7(2), 147–177.
